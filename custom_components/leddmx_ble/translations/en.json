@@ -1,0 +1,49 @@
+{
+  "title": "LEDDMX BLE (LED LAMP)",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add LEDDMX controller",
+        "description": "Choose an automatically discovered controller or add one manually."
+      },
+      "discovered": {
+        "title": "Choose LEDDMX controller",
+        "description": "Controllers currently visible to Home Assistant Bluetooth.",
+        "data": {
+          "address": "Device"
+        }
+      },
+      "manual": {
+        "title": "Add LEDDMX controller manually",
+        "description": "Enter the Bluetooth address of the LEDDMX controller.",
+        "data": {
+          "address": "Bluetooth address (MAC)",
+          "name": "Name"
+        }
+      },
+      "bluetooth_confirm": {
+        "title": "Discovered {name}",
+        "description": "Found a controller at {address}.",
+        "data": {
+          "name": "Name"
+        }
+      }
+    },
+    "menu": {
+      "user": {
+        "discovered": "Choose a discovered device",
+        "manual": "Enter MAC address manually"
+      }
+    },
+    "error": {
+      "invalid_address": "Invalid MAC address.",
+      "cannot_connect": "Cannot connect to the controller. Close the LED LAMP app and try again."
+    },
+    "abort": {
+      "already_configured": "This controller is already configured.",
+      "cannot_connect": "Cannot connect to the controller.",
+      "not_supported": "The discovered device does not appear to be a supported LEDDMX controller.",
+      "no_devices_found": "No LEDDMX controllers are currently visible."
+    }
+  }
+}
