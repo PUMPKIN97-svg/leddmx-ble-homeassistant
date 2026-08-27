@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.1
+- Fixed Home Assistant custom-integration translation schema.
+- Removed `strings.json`; custom integrations use `translations/*.json`.
+- Sorted `manifest.json` keys for Hassfest.
+- Added local `brand/icon.png` required by HACS validation.
+- Kept Bluetooth discovery, manual MAC fallback, RGB, brightness, effects and effect speed.
+
 ## 0.2.0
 
 - Added a discovered-device picker to the manual setup flow.

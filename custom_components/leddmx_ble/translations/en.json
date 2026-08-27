@@ -4,7 +4,11 @@
     "step": {
       "user": {
         "title": "Add LEDDMX controller",
-        "description": "Choose an automatically discovered controller or add one manually."
+        "description": "Choose an automatically discovered controller or add one manually.",
+        "menu_options": {
+          "discovered": "Choose a discovered device",
+          "manual": "Enter MAC address manually"
+        }
       },
       "discovered": {
         "title": "Choose LEDDMX controller",
@@ -27,12 +31,6 @@
         "data": {
           "name": "Name"
         }
-      }
-    },
-    "menu": {
-      "user": {
-        "discovered": "Choose a discovered device",
-        "manual": "Enter MAC address manually"
       }
     },
     "error": {

@@ -4,7 +4,11 @@
     "step": {
       "user": {
         "title": "Dodaj sterownik LEDDMX",
-        "description": "Wybierz automatycznie wykryty sterownik lub dodaj go ręcznie."
+        "description": "Wybierz automatycznie wykryty sterownik lub dodaj go ręcznie.",
+        "menu_options": {
+          "discovered": "Wybierz wykryte urządzenie",
+          "manual": "Wpisz adres MAC ręcznie"
+        }
       },
       "discovered": {
         "title": "Wybierz sterownik LEDDMX",
@@ -27,12 +31,6 @@
         "data": {
           "name": "Nazwa"
         }
-      }
-    },
-    "menu": {
-      "user": {
-        "discovered": "Wybierz wykryte urządzenie",
-        "manual": "Wpisz adres MAC ręcznie"
       }
     },
     "error": {
